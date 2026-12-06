@@ -1,0 +1,17 @@
+[package]
+name = "scriptures"
+version = "0.1.0"
+edition = "2024"
+publish = false
+
+[dependencies]
+gtk = { package = "gtk4", version = "0.11", default-features = false }
+gtk4-layer-shell = "0.9"
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+unicode-segmentation = "1.13"
+
+[profile.release]
+lto = "thin"
+strip = "symbols"
+panic = "abort"

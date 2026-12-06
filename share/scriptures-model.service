@@ -1,0 +1,10 @@
+[Unit]
+Description=Scriptures local language model
+
+[Service]
+ExecStart=%h/.local/bin/scriptures --serve-model
+RuntimeDirectory=scriptures
+RuntimeDirectoryMode=0700
+UMask=0077
+Nice=5
+NoNewPrivileges=yes

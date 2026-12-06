@@ -1,0 +1,9 @@
+[Desktop Entry]
+Type=Application
+Name=Scriptures
+Comment=Correct and translate selected text with a local model
+Comment[ru]=Исправление и перевод выделенного текста локальной моделью
+Exec=scriptures --open
+Icon=scriptures
+Terminal=false
+Categories=Utility;Accessibility;
